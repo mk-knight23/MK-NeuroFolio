@@ -1,3 +1,5 @@
+![MK-NeuroFolio — project banner](assets/banner.svg)
+
 # AI Frontend Engineer Portfolio — Kazi Musharraf (MK Knight)
 
 An AI-native frontend portfolio — **LLM-powered interfaces, agent-driven UX and AI web apps** built with React & TypeScript, in a cinematic motion-driven UI.
